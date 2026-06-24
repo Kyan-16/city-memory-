@@ -1,0 +1,16 @@
+## 本地配置文件模板
+## 复制此文件为 local.properties 并根据实际环境修改
+## 此文件不应提交到版本控制
+
+## Android SDK 路径
+## Windows 示例: sdk.dir=D:\\AndroidStudio\\SDK
+## Linux/Mac 示例: sdk.dir=/home/user/Android/Sdk
+sdk.dir=YOUR_ANDROID_SDK_PATH
+
+## Flutter SDK 路径
+## Windows 示例: flutter.sdk=D:\\AndroidStudio\\Flutter\\flutter-3.24\\flutter
+## Linux/Mac 示例: flutter.sdk=/home/user/flutter
+flutter.sdk=YOUR_FLUTTER_SDK_PATH
+
+## Gradle 用户目录（可选，使用默认即可）
+## gradle.user.home=YOUR_GRADLE_USER_HOME

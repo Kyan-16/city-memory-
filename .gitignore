@@ -1,0 +1,60 @@
+# === IDE 配置 ===
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# === 构建产物 ===
+backend/target/
+backend/*.jar
+frontend/build/
+frontend/android/.gradle/
+frontend/android/app/.cxx/
+frontend/android/.cxx/
+frontend/android/.kotlin/
+frontend/.dart_tool/
+frontend/.pub/
+frontend/android/build/
+frontend/coverage/
+frontend/.flutter-plugins-dependencies
+frontend/android/local.properties
+*.class
+*.jar
+
+# === 依赖目录 ===
+admin-web/node_modules/
+frontend/android/.gradle/
+frontend/.pub-cache/
+
+# === 环境配置（敏感信息） ===
+.env
+.env.local
+*.env
+frontend/.env
+android/local.properties
+
+# === 上传文件 ===
+uploads/
+backend/uploads/
+
+# === 数据库备份 ===
+*.sql
+city_memory_backup.sql
+
+# === 操作系统文件 ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# === 日志 ===
+*.log
+logs/
+
+# === Flutter 生成文件 ===
+frontend/**/*.g.dart
+
+# === Gradle 临时/构建文件 ===
+fix_baidu_map.gradle.kts
